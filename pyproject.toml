@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai37-ugc-brief-qa"
+version = "0.2.0"
+description = "Local checker that scores short-form UGC ad briefs before production"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anshu Singh, AI37 Studio" }]
+keywords = ["ugc", "advertising", "brief", "qa", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+brief-qa = "brief_qa:main"
+
+[project.urls]
+Repository = "https://github.com/ansshusingh23-bot/ai37-ugc-brief-qa"
+
+[tool.setuptools]
+py-modules = ["brief_qa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -15,7 +15,7 @@ Thanks for helping improve AI37 UGC Brief QA.
 Run the examples and tests:
 
 ```bash
-python3 brief_qa.py good-brief.md
+python3 brief_qa.py examples/good-brief.md
 python3 -m pytest
 ```
 
